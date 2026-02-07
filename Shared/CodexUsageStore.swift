@@ -1,7 +1,7 @@
 import Foundation
 
 enum CodexUsageStore {
-    static let appGroupID = "group.com.dongshan.codexusage"
+    static let appGroupID = "group.com.dongshan.xd.codexusage"
     private static let payloadKey = "CodexUsageWidget.Payload"
 
     private static var defaults: UserDefaults? {

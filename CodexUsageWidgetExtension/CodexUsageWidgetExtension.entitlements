@@ -6,7 +6,7 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.dongshan.codexusage</string>
+		<string>group.com.dongshan.xd.codexusage</string>
 	</array>
 </dict>
 </plist>

@@ -25,6 +25,7 @@ struct CodexStatusBarLabel: View {
 
 struct CodexStatusBarMenu: View {
     @EnvironmentObject private var viewModel: UsageViewModel
+    @Environment(\.openWindow) private var openWindow
 
     var body: some View {
         Group {
@@ -65,10 +66,6 @@ struct CodexStatusBarMenu: View {
 
     private func openMainWindow() {
         NSApp.activate(ignoringOtherApps: true)
-        if let window = NSApp.windows.first(where: { $0.canBecomeKey && !$0.isMiniaturized }) {
-            window.makeKeyAndOrderFront(nil)
-            return
-        }
-        NSApp.sendAction(#selector(NSWindow.makeKeyAndOrderFront(_:)), to: nil, from: nil)
+        openWindow(id: "main")
     }
 }

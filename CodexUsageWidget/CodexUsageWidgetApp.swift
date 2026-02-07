@@ -14,7 +14,7 @@ struct CodexUsageWidgetApp: App {
         }
         .menuBarExtraStyle(.menu)
 
-        WindowGroup {
+        WindowGroup(id: "main") {
             ContentView()
                 .environmentObject(viewModel)
                 .onAppear {
